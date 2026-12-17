@@ -1,13 +1,15 @@
-# Higher Education Lobbying Observatory · 2004–2024
+# Higher Education Lobbying Observatory · 2004–2025
 
 [Explore the dashboard](https://jparkteach.github.io/higher-ed-lobbying-observatory2/) or [compare Camp’s models](https://jparkteach.github.io/higher-ed-lobbying-observatory2/#models).
 
-Explore 45,756 campus-year records by year, sector and location. Dashed lines mark source changes in 2015 and 2023. The 2023–2024 estimates draw on federal lobbying disclosures. A campus can be covered directly or through a reporting group. Group spending is allocated by undergraduate full-time-equivalent enrollment and time in scope.
+The dashboard contains 47,951 campus-year records. The 2025 results are **provisional**. The 2,195 new records follow the earlier roster, including linked campus identifiers and one closing university. Of the 727 records with direct or group coverage, 46 lack a dollar estimate. Current-year funding ratios remain blank while 2025 IPEDS budget, Pell and fall enrollment data are pending.
 
-The annual chart starts with a 49% increase in public campus spending for 2015–2022. Clear the checkbox to see the underlying figures. The scenario does not affect 2023–2024, downloads, campus profiles or models. Spending is in 2014 dollars unless labeled nominal.
+Federal filings supply lobbying outcomes for 2023–2025. Unmatched records receive a proxy zero. Missing dollar amounts on covered records stay blank. Each group total is allocated by undergraduate full-time-equivalent enrollment and time in scope. The provisional 2025 weights use 2024–25 annual enrollment. Reconciled spending was $92,075,257 in nominal dollars, equivalent to $67,704,919 in 2014 dollars.
 
-The 2023–2024 selection export includes filing coverage, reporting groups and nominal amounts before inflation adjustment. Unmatched campus-years count as zero for the models and charts. This proxy may miss activity. A matched record without a dollar amount retains its coverage and a blank spending value. The [annual coverage file](annual_coverage.csv) shows these counts and the totals before and after model exclusions.
+The 49% chart setting applies only to the public line in 2015–2022. It leaves downloads, profiles and regressions unchanged. Dashed lines mark the 2015 and 2023 source changes. Hollow markers indicate provisional 2025 points.
 
-Camp’s six original regressions for 2004–2014 appear alongside the 2015–2024 extension. Choose the sample and outcome to compare funding estimates, conventional confidence intervals, robust p-values and sample sizes. The archived matched eight-year test ends in 2022. The main comparisons do not test changes between periods.
+The six model comparisons pair 2004–2014 with 2015–2025. The later period extends registration and spending outcomes while holding the 2015–2024 predictors and system classifications fixed. Group assignments and samples differ between periods. Separate confidence intervals cannot establish a change between periods. The matched eight-year comparison ends in 2022.
 
-To work offline, download the repository, extract it and open `index.html`.
+[Annual coverage](annual_coverage.csv) · [Regression estimates](period_model_estimates.csv) · [Sector tests](adjusted_sector_tests.csv)
+
+For offline use, download the repository, extract it and open `index.html`.
